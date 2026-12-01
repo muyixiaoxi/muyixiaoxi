@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm 成熙 👋</h1>
+<h1 align="center">Hi, I'm 杨成熙 👋</h1>
 
 <p align="center"><strong>Go 后端开发 · 实时通信 · AI 应用</strong></p>
 
