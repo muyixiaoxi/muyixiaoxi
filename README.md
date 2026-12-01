@@ -23,8 +23,7 @@
 
 ## 做过的项目
 
-- **[Link](https://github.com/muyixiaoxi/Link)**：Go 实时聊天系统，支持单聊、群聊与 WebRTC 音视频通话，实践消息 ACK、重传及离线消息处理。
-- **[mdns-scan](https://github.com/muyixiaoxi/mdns-scan)**：Go 编写的 mDNS / DNS-SD 网络资产发现工具，支持 IPv4 / IPv6、服务信息解析与 JSON 输出。
+- **[Loop](https://github.com/muyixiaoxi/loop)**：基于 Go、Gin、GORM、Redis 与 React 开发的实时通信与 AI 聊天应用，支持单聊、群聊、离线消息及 WebRTC 音视频通话，集成 DeepSeek 对话能力。
 
 ## 写过的东西
 
